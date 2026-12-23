@@ -96,3 +96,13 @@ Details and accepted data limitations are in `CAPITAL_UPDATE.md`. The author has
 The black-and-white exporter now preserves independent colour/linetype and colour/shape variables and visible shapes for point groups. This fixes the supplied blank scenario figure. Regression checks run with `Rscript scripts/test_bw_plot_scales.R`. `scripts/update_section23_24_documents.py` updates the two reviewed Word files after the figures exist; the original document builder calls it automatically.
 
 For an existing RStudio clone, use Git Pull or run `git pull` in its Terminal, then restart R and run `source("run_all_v6.R", encoding = "UTF-8")` in the Console. Pull updates source files; calculations and locally generated documents are refreshed only when their scripts run. The complete offline archive includes the final data and generated outputs.
+
+## Section 2.3 update of 23 December 2026
+
+`10_section_2_3_repricing_gap_v7.R` replaces v6 as step "10" of `run_all_v6.R`. Version v6 is kept for comparison only.
+
+- Behavioural EVE: the duration of demand funds is a relative change in value, so it is now multiplied by their present value `(r + δ)/(i + δ)`. Foreign-currency funds are discounted at the FX interbank rate (`PAR$fx_bench`, 2.06%) instead of the hryvnia policy rate. System ΔEVE at +200 bp is +11.8% of capital (v6: +12.6%). The contractual result, −12.2%, does not change.
+- NIM validation: the scaling factor TA/IEA is lagged within each bank. The coefficient on the revealed gap is 0.797 (s.e. 0.123); v6 gave 0.768 (0.111).
+- Block R9 (additional figures) now also works when step 10 is started from `run_all_v6.R`; v6 stopped there with `object 'CAP' not found`.
+
+Rerun step 10 to refresh `output_nbu/section_2_3`. `12_bank_excel.py` still writes the v6 behavioural-duration formula into Tool 12; the corrected workbooks are published on the author's website.
