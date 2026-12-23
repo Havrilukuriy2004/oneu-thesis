@@ -29,7 +29,7 @@ ensure_capital_inputs()
 SCRIPTS <- c("01" = "01_nbu_download_v6.R", "01c" = "01c_fill_gaps_v6.R", "01b" = "01b_check_db_v6.R", "02" = "02_build_marts_v6.R",
              "03" = "03_section_2_1_analysis_v2.R", "04" = "04_section_2_1_deposit_dynamics.R", "05" = "05_section_2_1_assets_joint.R",
              "06" = "06_dynamics_v6.R", "07" = "07_section_2_2_transmission.R", "09" = "09_expectations_money_v6.R",
-             "10" = "10_section_2_3_repricing_gap_v6.R", "11" = "11_section_2_4_shadow_cost_v6.R", "08" = "08_thesis_tables_v6.R", "12" = "12_bank_excel_v6.R", "13" = "13_irrbb_stress_test_v6.R", "14" = "14_ou_deposit_dynamics_v6.R")
+             "10" = "10_section_2_3_repricing_gap_v7.R", "11" = "11_section_2_4_shadow_cost_v6.R", "08" = "08_thesis_tables_v6.R", "12" = "12_bank_excel_v6.R", "13" = "13_irrbb_stress_test_v6.R", "14" = "14_ou_deposit_dynamics_v6.R")
 run_step <- function(id) {
   f <- file.path(.root, SCRIPTS[[id]]); t0 <- Sys.time()
   message(sprintf("\n========== %s  %s ==========", id, SCRIPTS[[id]]))

@@ -243,7 +243,7 @@ def foot(ws, r, extra=()):
     put(ws, r, 1, "«–» — явища не було; «…» — даних немає або показник не визначений.", A9I); r += 1
     for t in extra:
         put(ws, r, 1, t, A9I, al=LEFT_NW); r += 1
-    put(ws, r, 1, "Джерело: розрахунки автора за даними НБУ (скрипти 10_section_2_3_repricing_gap_v6.R, 11_section_2_4_shadow_cost_v6.R, 12_bank_excel.py).", A9I)
+    put(ws, r, 1, "Джерело: розрахунки автора за даними НБУ (скрипти 10_section_2_3_repricing_gap_v7.R, 11_section_2_4_shadow_cost_v6.R, 12_bank_excel.py).", A9I)
     return r + 1
 
 

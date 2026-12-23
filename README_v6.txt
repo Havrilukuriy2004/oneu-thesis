@@ -113,7 +113,7 @@ macOS: див. README_MAC.txt (00_install_packages.R один раз, далі r
   07 P13a: передбачуваність рішень (крива ОВДП, опитування, минулі зміни) -> di_ant / di_sur; spec "exp" у панельних LP.
   09 -> output_nbu/expectations_money (EX21_* описові до 2.1, EX22_* економетрика до 2.2). 08 додає ці таблиці у Word.
 
-2.3 / 2.4 / EXCEL (05.11.2026): 10_section_2_3_repricing_gap_v6.R -> output_nbu/section_2_3; 11_section_2_4_shadow_cost_v6.R -> output_nbu/section_2_4;
+2.3 / 2.4 / EXCEL (05.11.2026): 10_section_2_3_repricing_gap_v7.R -> output_nbu/section_2_3; 11_section_2_4_shadow_cost_v6.R -> output_nbu/section_2_4;
   12_bank_excel_v6.R (+ 12_bank_excel.py) -> output_nbu/bank_excel/Bank_Repricing_Funding_Tool.xlsx. Порядок: ... 07, 09, 10, 11, 08, 12.
 13_irrbb_stress_test_v6.R (+ .py) -> output_nbu/bank_excel/IRRBB_Stress_Test.xlsx; MODELS включає "13".
 14_ou_deposit_dynamics_v6.R -> output_nbu/ou_dynamics (OU_*); MODELS: ... 10, 14, 11, 08, 12, 13.
